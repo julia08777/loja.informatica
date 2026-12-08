@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "loja.informatica-main",
+    "slug": "loja-informatica-main",
+    "version": "1.0.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ]
+  }
+}
